@@ -76,7 +76,8 @@ export function Foot() {
     <footer>
       <p>일을 맡겼다는 사실만으로 정보가 새는 것은 아닙니다. 앱 회사는 법에 따라 맡긴 곳을 공개하고, 이 화면은 그 목록을 앱끼리 겹쳐 본 것입니다. 한 회사에 사고가 나도 모든 앱이 피해를 입는 것은 아닙니다.</p>
       <p>앱 {apps.length}개의 개인정보 처리방침을 {checkedAt}에 확인했습니다. 앱이 직접 맡긴 곳만 셌고, 그 회사가 다시 맡긴 곳은 뺐습니다. 토스와 이동통신 3사는 맡긴 곳이 아주 많아 다른 앱 문서에도 나오는 이름 위주로 옮겼습니다. 문서에서 옮겨 적은 목록이라 빠진 곳이 있을 수 있으니, 중요한 결정은 앱 문서 원문으로 확인하세요.</p>
-      <p>앱 추천 순위 출처: <a href="https://www.genrank.com" target="_blank" rel="noreferrer">GenRank.com</a></p>
+      <p>AI 답은 GenRank가 모은 원문을 낱말로 셌습니다. 앱 이름은 GenRank가 답에서 뽑은 이름으로 세고, 내 정보를 다른 회사에 맡긴다는 말이 한 문장에 있으면 &lsquo;맡기는 곳을 말한 답&rsquo;으로 셌습니다.</p>
+      <p>AI 답과 앱 추천 순위 출처: <a href="https://www.genrank.com" target="_blank" rel="noreferrer">GenRank.com</a></p>
     </footer>
   );
 }

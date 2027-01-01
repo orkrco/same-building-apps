@@ -26,7 +26,7 @@ const shot = async (file, title, set) => {
 };
 const top = (ids) => data.companies.map((c) => ({ c, u: c.uses.filter((x) => ids.includes(x.app)) })).filter((x) => x.u.length > 1).sort((a, b) => b.u.length - a.u.length);
 const pair = (list) => list.slice(0, 2).map((x) => building(x.c, x.u, 9)).join("");
-await shot("home", "같은 건물<br>쓰는 앱들<small>내 앱들이 내 정보를 같이 맡긴 회사</small>", ["트랜스코스모스코리아", "amazonwebservices"].map((k) => data.companies.find((c) => c.key === k)).map((c) => building(c, c.uses, 9)).join(""));
+await shot("home", "같은 건물<br>쓰는 앱들<small>AI가 추천한 앱, 깔기 전에<br>내 정보가 모이는 곳부터</small>", ["트랜스코스모스코리아", "amazonwebservices"].map((k) => data.companies.find((c) => c.key === k)).map((c) => building(c, c.uses, 9)).join(""));
 for (const [i, c] of data.companies.entries()) await shot(`company-${i}`, `${c.name}에 ${c.kind} 일을 맡긴 앱 ${c.uses.length}개`, building(c, c.uses, 9));
 for (const a of data.apps) {
   const mine = data.companies.filter((c) => c.uses.some((u) => u.app === a.id)).sort((x, y) => y.uses.length - x.uses.length);

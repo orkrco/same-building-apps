@@ -8,7 +8,7 @@ a { color:inherit; text-underline-offset:3px; }
 h1,h2,h3,.verdict { font-weight:700; text-wrap:balance; line-height:1.3; letter-spacing:-.02em; }
 
 .top,.verdict,.count,.detail,footer { width:100%; max-width:760px; margin-inline:auto; padding-inline:18px; }
-main > header.top { max-width:none; background:var(--sky); padding:22px max(18px,calc(50% - 362px)) 0; }
+header.top { max-width:none; background:var(--sky); padding:22px max(18px,calc(50% - 362px)) 0; }
 h1 { font-size:clamp(27px,7.2vw,42px); }
 .top p { margin-top:8px; max-width:40em; font-size:15.5px; text-wrap:pretty; }
 .picker { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:16px; }
@@ -74,3 +74,36 @@ footer { margin-top:44px; padding-block:22px 48px; font-size:14px; color:var(--s
 .sheet > h1,.sheet > p,.sheet > ul,.sheet > .alts { max-width:760px; margin-inline:auto; padding-inline:18px; } .sheet > h1 { font-size:clamp(25px,6.6vw,38px); } .sheet > p { margin-top:10px; } .sheet > .back { margin-top:16px; }
 .firms { list-style:none; margin-top:20px; } .firms li { border-top:1px solid #cfd6d5; padding:13px 0; display:grid; gap:3px; } .firms a { font-weight:600; font-size:17px; justify-self:start; padding-block:3px; } .firms li > span { font-size:15px; color:var(--soft); }
 .row { display:flex; flex-wrap:wrap; gap:5px; margin-top:4px; } .row .plate { font-size:15px; padding:5px 8px 4px; }
+
+/* 깔까 하는 앱 */
+.top .ask-for { font-size:16px; margin-top:16px; letter-spacing:-.01em; } .ask-for + .picker,.ask-for + .wants { margin-top:6px; }
+.wants { display:flex; gap:7px; overflow-x:auto; scrollbar-width:none; margin-inline:-18px; padding:2px 18px 4px; } .wants::-webkit-scrollbar { display:none; }
+.want { flex:none; min-height:44px; padding:4px 13px; font-family:var(--sign); font-size:18px; line-height:1; white-space:nowrap; border:2px dashed #7d8e8c; color:var(--soft); }
+.want[aria-pressed=true] { background:var(--bg); color:var(--fg); border:2px solid var(--edge,var(--bg)); }
+.plate.new { outline:2.5px solid var(--ink); outline-offset:1px; }
+.stack .plate.new { animation:drop .5s cubic-bezier(.2,1.35,.45,1) backwards; animation-delay:var(--d); }
+@keyframes drop { from { transform:translateY(-70px) rotate(-5deg); opacity:0; } }
+.count button { min-height:42px; font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+.versus { width:100%; border-collapse:collapse; margin-top:16px; } .versus caption { text-align:left; font-size:15px; padding-bottom:8px; } .versus caption a { margin-left:6px; } .versus caption small { margin-left:6px; font-size:13px; color:var(--soft); }
+.versus td,.versus th { border-top:1px solid #cfd6d5; padding:4px 0; height:46px; text-align:left; font-weight:400; } .versus td:first-child { width:42px; color:var(--soft); } .versus td:last-child { text-align:right; }
+.versus .now th { font-weight:700; } .versus button { min-width:64px; min-height:44px; text-align:right; font-weight:600; text-decoration:underline; text-underline-offset:3px; } .versus .unknown { color:var(--soft); }
+.acts { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; } .do.line { background:none; color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--ink); }
+.news { padding:8px 12px; background:#fff; }
+
+/* 불 꺼진 밤: 누른 건물에서 가까운 간판부터 차례로 꺼진다 */
+.town header.top,.town .scene,.town .building,.town .door { transition:background-color .45s, color .45s; }
+.town .scene { background:var(--sky); } .town .count { background:var(--road); max-width:none; padding-inline:max(18px,calc(50% - 362px)); }
+.dark { --sky:#15222a; --wall:#2a3940; --wall-on:#22303a; --soft:#a9b8ba; color:#eef3f3; }
+.dark .verdict strong { box-shadow:inset 0 -.42em 0 #8c2f16; }
+.dark .sign[aria-pressed=false] { background:#1f2e36; color:#90a1a4; box-shadow:inset 0 0 0 1.5px #3a4b53; }
+.dark .want { color:#a9b8ba; border-color:#4a5c64; } .dark .want[aria-pressed=true] { color:var(--fg); }
+.dark .door { background:#d9dfdc; color:#14201f; } .dark .door small { color:#45524f; } .dark .building[aria-pressed=true] .door { background:#10191f; color:#7f9094; border-color:#05090c; } .dark .building[aria-pressed=true] .door small { color:#7f9094; }
+.dark .plate:not(.off),.dark .sign[aria-pressed=true]:not(.off) { box-shadow:inset 0 0 0 1.5px var(--edge,var(--bg)),0 0 16px color-mix(in srgb,var(--edge,var(--bg)) 75%,#fff 10%); }
+.dark .plate.off { animation:blackout .55s steps(1) both; animation-delay:var(--d); outline-color:#56676e; }
+.dark .sign.off { animation:blackout .55s steps(1) both; }
+@keyframes blackout { 0%,30% { background:var(--bg); color:var(--fg); } 15%,45%,to { background:#1b2830; color:#5f7177; box-shadow:inset 0 0 0 1.5px #33444c; } }
+@media (prefers-reduced-motion:reduce) { .dark .off { background:#1b2830; color:#5f7177; box-shadow:inset 0 0 0 1.5px #33444c; } }
+
+/* AI 답 원문에서 센 사실 */
+.top .fact { margin-top:12px; font-size:17px; line-height:1.5; } .fact b { font-weight:700; box-shadow:inset 0 -.45em 0 #fff; } .dark .fact b { box-shadow:inset 0 -.45em 0 #8c2f16; }
+.said { margin-top:18px; padding:12px 14px; background:#e6edee; } .said small { font-size:13px; color:var(--soft); } .said summary { min-height:40px; padding-block:8px; cursor:pointer; font-size:15px; text-decoration:underline; text-underline-offset:3px; } .said ul { margin-left:1.2em; font-size:15px; } .said li a { display:inline-block; padding-block:5px; }

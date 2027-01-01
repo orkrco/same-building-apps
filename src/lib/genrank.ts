@@ -4,7 +4,7 @@ import { APP_BY_RANK_NAME } from "./data";
 export interface RankedApp { rank: number; name: string; slug?: string }
 export interface CategoryRanking {
   key: string; label: string; url: string;
-  week: string; live: boolean; apps: RankedApp[];
+  week: string; weekStart?: string; live: boolean; apps: RankedApp[];
 }
 /** 앱 하나가 어느 업종에서 몇 위인지(가장 높은 자리 하나) */
 export type Places = Record<string, { label: string; key: string; rank: number }>;
@@ -22,14 +22,14 @@ const SAVED: { key: string; label: string; names: string[] }[] = [
 ];
 export const CATEGORY_KEYS = SAVED.map((c) => c.key);
 
-const API = process.env.GENRANK_API_BASE?.trim() || "https://www.genrank.com/api/v2";
+export const API = process.env.GENRANK_API_BASE?.trim() || "https://www.genrank.com/api/v2";
 interface RawRankings { week_start?: string; rankings?: { rank?: number; name?: string; slug?: string }[] }
 
 // 거절되거나 느리면 10분 동안 다시 부르지 않는다(쪽마다 다시 부르면 무료 한도를 다 쓴다).
 const REST_MS = 10 * 60 * 1000;
 let restUntil = 0;
 
-const weekLabel = (d: string) => {
+export const weekLabel = (d: string) => {
   const [y, m, day] = d.split("-").map(Number);
   return `${y}년 ${m}월 ${day}일 주`;
 };
@@ -68,6 +68,7 @@ export async function getRankings(): Promise<CategoryRanking[]> {
         label: c.label,
         url: `https://www.genrank.com/ko-kr/c/${c.key}`,
         week: live && raw?.week_start ? weekLabel(raw.week_start) : SAVED_WEEK,
+        weekStart: live ? raw?.week_start : undefined,
         live,
         apps: live
           ? rows.map((r, i) => ({ rank: r.rank ?? i + 1, name: r.name as string, slug: r.slug }))

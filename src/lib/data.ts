@@ -9,15 +9,7 @@ export const companies: Company[] = data.companies;
 export const checkedAt: string = data.checkedAt;
 export const appOf = new Map(apps.map((a) => [a.id, a]));
 
-// GenRank 순위에 나오는 이름 → 문서를 읽은 앱. only는 한 문서 안에 딸린 서비스 이름.
-export const APP_BY_RANK_NAME: Record<string, { id: string; only?: string }> = {
-  쿠팡: { id: "coupang" }, 쿠팡플레이: { id: "coupang", only: "쿠팡플레이" }, 쿠팡이츠: { id: "coupang", only: "쿠팡이츠" },
-  무신사: { id: "musinsa" }, KREAM: { id: "kream" }, 번개장터: { id: "bunjang" },
-  "컬리 (Kurly)": { id: "kurly" }, 컬리: { id: "kurly" }, 마켓컬리: { id: "kurly" },
-  TVING: { id: "tving" }, 티빙: { id: "tving" }, Wavve: { id: "wavve" }, 웨이브: { id: "wavve" }, 넷플릭스: { id: "netflix" }, Netflix: { id: "netflix" },
-  카카오톡: { id: "kakaotalk" }, KakaoTalk: { id: "kakaotalk" }, 카카오페이: { id: "kakaopay" }, 토스: { id: "toss" }, 토스페이: { id: "toss" },
-  SK텔레콤: { id: "skt" }, SKT: { id: "skt" }, KT: { id: "kt" }, LG유플러스: { id: "lguplus" }
-};
+export { APP_BY_RANK_NAME } from "./count";
 
 /** 쿠팡 문서는 쿠팡플레이·쿠팡이츠를 함께 다룬다. 그 서비스에만 맡긴 일인지 가린다. */
 export const covers = (u: Use, hit: { id: string; only?: string }) =>

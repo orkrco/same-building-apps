@@ -2,12 +2,13 @@
   "name": "app-behind",
   "version": "1.0.0",
   "private": true,
-  "description": "쓰는 앱을 켜면 그 앱들이 개인정보 처리를 함께 맡긴 회사를 보여 주는 웹앱",
+  "description": "AI가 추천한 앱을 깔기 전에, 내 앱들이 개인정보 처리를 함께 맡긴 회사를 보여 주는 웹앱",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "count": "node --env-file=.env.local scripts/count.mjs"
   },
   "dependencies": {
     "next": "^15.3.0",
