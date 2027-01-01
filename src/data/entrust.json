@@ -1,0 +1,2472 @@
+{
+ "checkedAt": "2027-01-01",
+ "apps": [
+  {
+   "id": "musinsa",
+   "name": "무신사",
+   "effective": "2026-12-28",
+   "url": "https://member.one.musinsa.com/agreement/privacy-policy",
+   "count": 32
+  },
+  {
+   "id": "kream",
+   "name": "KREAM",
+   "effective": "2026-12-28",
+   "url": "https://kream.co.kr/notice/1201",
+   "count": 27
+  },
+  {
+   "id": "bunjang",
+   "name": "번개장터",
+   "effective": "2026-10-23",
+   "url": "https://terms.bunjang.co.kr/terms/privacy.html",
+   "count": 22
+  },
+  {
+   "id": "coupang",
+   "name": "쿠팡",
+   "effective": "2026-12-17",
+   "url": "https://privacy.coupang.com/ko/center/coupang/",
+   "count": 26
+  },
+  {
+   "id": "kurly",
+   "name": "컬리",
+   "effective": "2024-11-19",
+   "url": "https://www.kurly.com/user-terms/privacy-policy",
+   "count": 19
+  },
+  {
+   "id": "tving",
+   "name": "티빙",
+   "effective": "2026-12-28",
+   "url": "https://www.tving.com/policy/privacy",
+   "count": 10
+  },
+  {
+   "id": "kakaotalk",
+   "name": "카카오톡",
+   "effective": "2026-12-29",
+   "url": "https://www.kakao.com/policy/privacyPolicy/policyPrivacyBusiness?lang=ko",
+   "count": 34
+  },
+  {
+   "id": "kakaopay",
+   "name": "카카오페이",
+   "effective": "표시 없음",
+   "url": "https://pay-account-web.kakao.com/terms/detail?terms_id=399",
+   "count": 24
+  },
+  {
+   "id": "toss",
+   "name": "토스",
+   "effective": "2026-12-04",
+   "url": "https://toss.im/privacy-policy?id=20914",
+   "count": 31
+  },
+  {
+   "id": "wavve",
+   "name": "웨이브",
+   "effective": "표시 못 찾음",
+   "url": "https://www.wavve.com/customer/agreement?category=privacy",
+   "count": 11
+  },
+  {
+   "id": "netflix",
+   "name": "넷플릭스",
+   "effective": "표시 못 찾음",
+   "url": "https://help.netflix.com/legal/kr-entrustment-and-overseas-transfers",
+   "count": 8
+  },
+  {
+   "id": "skt",
+   "name": "SK텔레콤",
+   "effective": "2026-12-23",
+   "url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+   "count": 38
+  },
+  {
+   "id": "kt",
+   "name": "KT",
+   "effective": "2026-12-23",
+   "url": "https://inside.kt.com/html/privacycenter/privacy102.html",
+   "count": 32
+  },
+  {
+   "id": "lguplus",
+   "name": "LG유플러스",
+   "effective": "2026-12-31",
+   "url": "https://privacy.lguplus.com/privacy/info/v1/1",
+   "count": 29
+  }
+ ],
+ "companies": [
+  {
+   "key": "nice평가정보",
+   "kind": "본인 확인",
+   "name": "NICE평가정보",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "나이스평가정보",
+     "work": "본인인증",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "NICE평가정보㈜",
+     "work": "계좌 확인 서비스",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)NICE평가정보",
+     "work": "본인확인 및 성인인증",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "나이스평가정보(주)",
+     "work": "본인확인 실명정보 검증",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "나이스평가정보(주)",
+     "work": "본인확인서비스 이용, 실명확인",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "NICE평가정보㈜",
+     "work": "계좌유효확인",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "NICE 평가정보㈜",
+     "work": "본인 확인 정보의 금융 정보 정확성 여부 확인",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "NICE평가정보㈜",
+     "work": "상품 가입시 실명인증",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "NICE평가정보㈜",
+     "work": "주민등록번호 대체수단 생성업무 대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "엔에이치엔케이씨피",
+   "kind": "결제",
+   "name": "NHN KCP",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "NHN한국사이버결제(주)",
+     "work": "결제 대행 서비스",
+     "only": "솔드아웃"
+    },
+    {
+     "app": "kream",
+     "raw": "엔에이치엔케이씨피(주)",
+     "work": "이용자 결제 대행 및 간편 결제 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "bunjang",
+     "raw": "엔에이치엔케이씨피㈜",
+     "work": "광고포인트 충전/환불 및 결제시스템 제공, 휴대폰 본인확인 서비스",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "엔에이치엔케이씨피 주식회사",
+     "work": "신용카드 및 기타결제 거래승인",
+     "only": ""
+    },
+    {
+     "app": "netflix",
+     "raw": "KCP",
+     "work": "결제 처리",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "엔에이치엔케이씨피㈜",
+     "work": "휴대폰 결제 인증 및 이용요금 정산",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "엔에이치엔케이씨피 주식회사",
+     "work": "휴대폰 본인확인서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "엔에이치엔케이씨피 주식회사",
+     "work": "본인확인 업무대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "엘지유플러스",
+   "kind": "문자·알림 보내기",
+   "name": "LG유플러스",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "주식회사 엘지유플러스",
+     "work": "고객 상담시스템 운영 및 관리",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "엘지유플러스",
+     "work": "안심번호서비스, STT 시스템 유지보수",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "㈜엘지유플러스",
+     "work": "문자 발송 서비스",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)LG유플러스",
+     "work": "문자메시지 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)엘지유플러스",
+     "work": "서비스 이용내역 통보, 050 안심번호 맵핑",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜LG 유플러스",
+     "work": "통신요금 연체사실 통지, 미납 해지 시 알림",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "㈜LG유플러스",
+     "work": "전자문서 전송 중계 업무",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "트랜스코스모스코리아",
+   "kind": "고객 상담",
+   "name": "트랜스코스모스코리아",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "트랜스코스모스코리아",
+     "work": "고객상담 및 고객센터 운영",
+     "only": ""
+    },
+    {
+     "app": "kream",
+     "raw": "(주)트랜스코스모스코리아",
+     "work": "고객 상담",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "트랜스코스모스코리아",
+     "work": "고객 상담 업무",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "㈜트랜스코스모스코리아",
+     "work": "고객 상담, TM 업무",
+     "only": ""
+    },
+    {
+     "app": "tving",
+     "raw": "(주)트랜스코스모스코리아",
+     "work": "티빙 고객센터 대행 서비스",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)트랜스코스모스코리아",
+     "work": "고객센터 운영 및 고객상담",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)트랜스코스모스코리아",
+     "work": "통합센터(고객센터, 가맹점센터, 금융안심센터 등) 운영 및 상담",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "케이지이니시스",
+   "kind": "결제",
+   "name": "KG이니시스",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "(주)케이지이니시스",
+     "work": "결제 대행 서비스",
+     "only": "29CM"
+    },
+    {
+     "app": "kream",
+     "raw": "(주)케이지이니시스",
+     "work": "본인인증 및 실명확인, 이용자 결제 대행 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)케이지이니시스",
+     "work": "결제처리",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)케이지이니시스",
+     "work": "토스 전자인증서비스의 중계",
+     "only": ""
+    },
+    {
+     "app": "netflix",
+     "raw": "INICIS",
+     "work": "결제 처리 및 연령 확인",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜케이지이니시스",
+     "work": "결제 서비스 제공",
+     "only": "T 멤버십·에이닷"
+    },
+    {
+     "app": "lguplus",
+     "raw": "주식회사 케이지이니시스",
+     "work": "본인 인증 업무",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "amazonwebservices",
+   "kind": "데이터 보관·운영",
+   "name": "아마존 웹서비스(AWS)",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "Amazon Web Services, Inc.",
+     "work": "인프라운영, 데이터 보관",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "Amazon Web Services",
+     "work": "데이터 보관",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "Amazon Web Services, Inc.",
+     "work": "데이터 보관",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "Amazon Web Services, Korea LLC.",
+     "work": "마이데이터 AWS 운영",
+     "only": ""
+    },
+    {
+     "app": "netflix",
+     "raw": "Amazon Web Services (AWS)",
+     "work": "인프라 및 IT 서비스",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "Amazon Web Services Inc.",
+     "work": "클라우드 인프라 및 대규모 언어모델 제공",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "Amazon Web Services Inc",
+     "work": "고객센터 상담 품질 향상을 위한 상담 내용 분석(국외 이전)",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "한국모바일인증",
+   "kind": "본인 확인",
+   "name": "한국모바일인증",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "한국모바일인증㈜",
+     "work": "본인인증",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "한국모바일인증",
+     "work": "본인확인",
+     "only": ""
+    },
+    {
+     "app": "tving",
+     "raw": "한국모바일인증",
+     "work": "본인인증 및 실명확인",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "한국모바일인증",
+     "work": "서비스 이용에 따른 본인확인 업무 및 민원처리",
+     "only": "T 우주·본인 확인 서비스"
+    },
+    {
+     "app": "kt",
+     "raw": "한국모바일인증㈜",
+     "work": "온라인서비스 본인확인 및 성인인증",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "한국모바일인증",
+     "work": "법정대리인 인증 확인, 본인확인 업무대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "오픈서베이",
+   "kind": "설문",
+   "name": "오픈서베이",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "오픈서베이",
+     "work": "고객 서베이 진행 및 운영",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "오픈서베이",
+     "work": "Dataspace 서비스 운영",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)오픈서베이",
+     "work": "리서치 용역 서비스",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)오픈서베이",
+     "work": "Dataspace 서비스 연간 구독",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜오픈서베이",
+     "work": "고객 만족도, 서비스 만족도 조사",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "㈜오픈서베이",
+     "work": "서비스 품질평가",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "braze",
+   "kind": "맞춤 알림·고객 관리",
+   "name": "Braze",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "Braze, Inc.",
+     "work": "고객 CRM 서비스 지원을 위한 데이터 보관 업무",
+     "only": ""
+    },
+    {
+     "app": "kream",
+     "raw": "Braze Inc",
+     "work": "맞춤형 효율화 서비스 제공, 광고성 정보 전송 시스템 운영",
+     "only": ""
+    },
+    {
+     "app": "bunjang",
+     "raw": "Braze, Inc",
+     "work": "CRM, 개인화 서비스 제공 관련 정보 안내 메시지 발송",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "Braze Inc",
+     "work": "푸시 메시지 발송 서비스",
+     "only": "쿠팡플레이"
+    },
+    {
+     "app": "kurly",
+     "raw": "Braze, Inc.",
+     "work": "CRM, 맞춤형 정보추천 서비스 제공, 메시지 발송",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "브레이즈",
+     "work": "서비스 이용안내 발송, 이용 행위 분석, 맞춤형 정보 추천·광고",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "카카오페이",
+   "kind": "결제",
+   "name": "카카오페이",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "(주)카카오페이",
+     "work": "이용자 결제 대행 및 간편 결제 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "bunjang",
+     "raw": "주식회사 카카오페이",
+     "work": "간편결제(카카오페이) 제공",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)카카오페이",
+     "work": "결제처리",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜카카오페이",
+     "work": "간편결제(카카오페이)를 통한 수납서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "카카오페이",
+     "work": "요금 수납 대행, 본인확인 실명정보 검증",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "주식회사 카카오페이",
+     "work": "IPTV 서비스 간편결제 대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "헥토파이낸셜",
+   "kind": "결제",
+   "name": "헥토파이낸셜",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "(주)헥토파이낸셜",
+     "work": "통합 결제 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "bunjang",
+     "raw": "주식회사 헥토파이낸셜",
+     "work": "결제시스템 제공, 계좌 유효성 검증",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)헥토파이낸셜",
+     "work": "결제처리, 계좌점유인증",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)헥토파이낸셜",
+     "work": "펌뱅킹 중계 및 부가서비스, 가상계좌 서비스",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜헥토파이낸셜",
+     "work": "휴대폰 결제 인증 및 이용요금 정산",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "헥토파이낸셜",
+     "work": "가상계좌 서비스, 자동이체 집금 중개",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "케이지파이낸셜",
+   "kind": "결제",
+   "name": "KG파이낸셜",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "(주)KG파이낸셜",
+     "work": "본인인증 및 실명확인",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)KG모빌리언스",
+     "work": "결제처리(휴대폰 등)",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "㈜KG모빌리언스",
+     "work": "요금결제",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜케이지파이낸셜",
+     "work": "휴대폰 결제 인증 및 이용요금 정산",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "KG모빌리언스",
+     "work": "휴대폰 본인확인서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "㈜KG파이낸셜",
+     "work": "본인확인 업무대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "코리아크레딧뷰로",
+   "kind": "본인 확인",
+   "name": "코리아크레딧뷰로(KCB)",
+   "uses": [
+    {
+     "app": "kakaotalk",
+     "raw": "(주)코리아크레딧뷰로",
+     "work": "본인확인 및 성인인증",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "코리아크레딧뷰로(주)",
+     "work": "휴대폰 본인확인, 카드 본인확인 서비스 이용",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "코리아크레딧뷰로(주)",
+     "work": "본인확인서비스 이용, 실명확인",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "코리아크레딧뷰로",
+     "work": "본인인증 서비스 대행",
+     "only": "T 우주 등"
+    },
+    {
+     "app": "kt",
+     "raw": "코리아크레딧뷰로㈜",
+     "work": "AI보이스피싱 피해탐지 업무, 인증정보 API 동의 획득",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "KCB",
+     "work": "보이스피싱 피해탐지 중계, 본인확인 업무대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "코스콤",
+   "kind": "내 정보 전송 중계",
+   "name": "코스콤",
+   "uses": [
+    {
+     "app": "kakaotalk",
+     "raw": "(주)코스콤",
+     "work": "(거점)중계기관 서비스 이용",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)코스콤",
+     "work": "(거점)중계기관 플랫폼 운영",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)코스콤",
+     "work": "마이데이터 중계기관 이용",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜코스콤",
+     "work": "개인정보 전송 요구에 따른 중계 기관 이용",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "(주)코스콤",
+     "work": "개인정보 전송 요구에 따른 중계 기관 이용",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "(주)코스콤",
+     "work": "개인정보 전송요구에 따른 중계 기관 이용",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "드림시큐리티",
+   "kind": "본인 확인",
+   "name": "드림시큐리티",
+   "uses": [
+    {
+     "app": "kakaotalk",
+     "raw": "드림시큐리티",
+     "work": "카카오인증서 데이터 중계 및 전송",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)드림시큐리티",
+     "work": "휴대폰 본인확인 서비스 이용",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)드림시큐리티",
+     "work": "토스인증 서비스 이용",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜드림시큐리티",
+     "work": "스마트 인증",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "㈜드림시큐리티",
+     "work": "스마트공동인증 서비스 동의 업무",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "(주)드림시큐리티",
+     "work": "본인확인 업무대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "cj대한통운",
+   "kind": "택배·배송",
+   "name": "CJ대한통운",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "CJ 대한통운(주)",
+     "work": "상품배송 및 반송, 택배 예약",
+     "only": "솔드아웃"
+    },
+    {
+     "app": "kream",
+     "raw": "CJ대한통운(주)",
+     "work": "상품 배송",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "씨제이대한통운㈜",
+     "work": "배송 서비스",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "CJ대한통운(주)",
+     "work": "상품배송",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "씨제이대한통운(주)",
+     "work": "상품 배송 업무 및 배송위치 조회 등",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "비바리퍼블리카",
+   "kind": "본인 확인",
+   "name": "비바리퍼블리카(토스)",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "비바리퍼블리카",
+     "work": "본인인증",
+     "only": ""
+    },
+    {
+     "app": "bunjang",
+     "raw": "주식회사 비바리퍼블리카",
+     "work": "간편결제(토스페이) 제공",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜비바리퍼블리카",
+     "work": "간편결제(토스페이)를 통한 수납서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "(주)비바리퍼블리카",
+     "work": "가입 청약 접수 및 고객 상담, 요금 조회 및 수납 대행",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "(주)비바리퍼블리카",
+     "work": "토스 채널을 통한 상품 판매(가입)",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "토스페이먼츠",
+   "kind": "결제",
+   "name": "토스페이먼츠",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "토스페이먼츠(주)",
+     "work": "이용자 결제 대행 및 간편 결제 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "bunjang",
+     "raw": "토스페이먼츠",
+     "work": "결제시스템 제공",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "토스페이먼츠 주식회사",
+     "work": "결제처리, 현금영수증 발행 및 계좌 유효성체크",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "토스페이먼츠 주식회사",
+     "work": "토스 간편결제 서비스 운영",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "토스페이먼츠",
+     "work": "결제 처리",
+     "only": "T 우주·에이닷"
+    }
+   ]
+  },
+  {
+   "key": "인포뱅크",
+   "kind": "문자·알림 보내기",
+   "name": "인포뱅크",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "인포뱅크(주)",
+     "work": "문자 서비스 전송 시스템 및 안심번호 서비스 운영",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "인포뱅크㈜",
+     "work": "카카오 알림톡, SMS/LMS/MMS 발송 서비스",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "인포뱅크",
+     "work": "문자메시지 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "인포뱅크(주)",
+     "work": "본인확인",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "인포뱅크㈜",
+     "work": "채팅상담 플랫폼 구축 및 운영 관리",
+     "only": "에이닷·AI 컨택센터"
+    }
+   ]
+  },
+  {
+   "key": "씨제이올리브네트웍스",
+   "kind": "문자·알림 보내기",
+   "name": "CJ올리브네트웍스",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "CJ 올리브네트웍스",
+     "work": "고객관계관리(CRM) 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "씨제이올리브네트웍스㈜",
+     "work": "카카오 알림톡, SMS/LMS/MMS 발송 서비스",
+     "only": ""
+    },
+    {
+     "app": "tving",
+     "raw": "씨제이올리브네트웍스(주)",
+     "work": "결제 대행 및 시스템 운영 대행, 위탁 연구/개발",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "씨제이올리브네트웍스(주)",
+     "work": "프로덕트 및 유저 행태 분석을 위한 데이터 수집 서비스",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "씨제이올리브네트웍스㈜",
+     "work": "메시지 발송, 광고시스템 운영 지원, 이용 행위 분석 지원",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "케이티",
+   "kind": "문자·알림 보내기",
+   "name": "KT",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "㈜케이티",
+     "work": "안심번호 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "케이티",
+     "work": "안심번호서비스, 메시지 발송",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)케이티",
+     "work": "문자메시지 서비스 제공, 안심번호 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)케이티",
+     "work": "기업메시징 서비스 업무",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜케이티",
+     "work": "통신요금 연체사실 통지, 미납 해지 시 알림",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "서울평가정보",
+   "kind": "본인 확인",
+   "name": "서울평가정보",
+   "uses": [
+    {
+     "app": "kakaotalk",
+     "raw": "서울평가정보(주)",
+     "work": "본인확인 및 성인인증",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "서울평가정보㈜",
+     "work": "본인확인",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "서울평가정보㈜",
+     "work": "본인확인 정보 생성 및 확인",
+     "only": "본인 확인 서비스"
+    },
+    {
+     "app": "kt",
+     "raw": "SCI평가정보",
+     "work": "휴대폰 본인확인서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "서울평가정보㈜",
+     "work": "주민등록번호 대체수단 생성업무 대행, 본인확인",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "엔에이치엔클라우드",
+   "kind": "문자·알림 보내기",
+   "name": "NHN클라우드",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "엔에이치엔클라우드㈜",
+     "work": "SMS 및 카카오 비즈 메시지, 이메일 발송",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "엔에이치엔클라우드",
+     "work": "메시지 발송",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "엔에이치엔클라우드(주)",
+     "work": "국제 문자 메시지 발송",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "엔에이치엔클라우드㈜",
+     "work": "구매내역 문자메시지 전송 대행",
+     "only": "T deal"
+    }
+   ]
+  },
+  {
+   "key": "메가존클라우드",
+   "kind": "데이터 보관·운영",
+   "name": "메가존클라우드",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "메가존클라우드",
+     "work": "MSP 서비스제공, DB운영",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "메가존클라우드",
+     "work": "메시지 발송",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "메가존클라우드㈜",
+     "work": "AWS 서비스 운영",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "메가존클라우드 주식회사",
+     "work": "AI 검색 서비스 운영을 위한 클라우드 인프라 제공",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "amplitude",
+   "kind": "이용 기록 분석",
+   "name": "Amplitude",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "Amplitude, Inc.",
+     "work": "서비스 이용 통계 분석 및 서비스 개선을 위한 이용 행태 분석",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "Amplitude, Inc",
+     "work": "이용 기록 분석(국외 이전)",
+     "only": ""
+    },
+    {
+     "app": "tving",
+     "raw": "Amplitude, lnc.",
+     "work": "서비스 개선을 위한 이용 기록 통계 및 분석",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "앰플리튜드",
+     "work": "이용 행위 분석 및 통계를 통한 서비스 개선",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "한국정보통신",
+   "kind": "결제",
+   "name": "한국정보통신",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "한국정보통신",
+     "work": "오프라인 결제 대행",
+     "only": ""
+    },
+    {
+     "app": "bunjang",
+     "raw": "한국정보통신 주식회사",
+     "work": "결제시스템 제공",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "한국정보통신(주)",
+     "work": "신용카드 및 기타결제 거래승인",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "한국정보통신(KICC)(주)",
+     "work": "신용카드 토큰 처리 서비스 간편결제",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "비지에프네트웍스",
+   "kind": "택배·배송",
+   "name": "BGF네트웍스",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "(주)비지에프네트웍스",
+     "work": "편의점 택배 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "bunjang",
+     "raw": "비지에프네트웍스",
+     "work": "편의점 운송 용역 업무",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)비지에프네트웍스",
+     "work": "카카오쇼핑 금액형 교환권 환불 업무",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)BGF네트웍스",
+     "work": "편의점택배 운송 용역",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "쿠콘",
+   "kind": "본인 확인",
+   "name": "쿠콘",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "주식회사 쿠콘",
+     "work": "지급이체 제공, 계좌 유효성 검증",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)쿠콘",
+     "work": "신분증 진위여부 확인, 계좌점유인증",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)쿠콘",
+     "work": "펌뱅킹 중계 서비스, 신분증 진위여부 확인 등",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)쿠콘",
+     "work": "펌뱅킹 서비스 중계, 대출 정보 중계",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "유베이스",
+   "kind": "고객 상담",
+   "name": "UBASE",
+   "uses": [
+    {
+     "app": "coupang",
+     "raw": "UBASE",
+     "work": "고객 상담 업무",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)유베이스",
+     "work": "고객센터 운영 및 고객상담",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "㈜유베이스",
+     "work": "고객상담, 고객상담 시스템 운영 관리, 서비스 품질관리",
+     "only": ""
+    },
+    {
+     "app": "netflix",
+     "raw": "UBASE",
+     "work": "고객 상담 지원",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "페이레터",
+   "kind": "결제",
+   "name": "페이레터",
+   "uses": [
+    {
+     "app": "kurly",
+     "raw": "페이레터㈜",
+     "work": "본인인증 서비스",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)페이레터",
+     "work": "결제처리",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "페이레터 주식회사",
+     "work": "요금결제, 결제 시스템 개발",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "페이레터㈜",
+     "work": "휴대폰 결제 인증 및 이용요금 정산",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "다날",
+   "kind": "결제",
+   "name": "다날",
+   "uses": [
+    {
+     "app": "kakaotalk",
+     "raw": "(주)다날",
+     "work": "본인확인 및 성인인증, 결제처리",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜다날",
+     "work": "휴대폰 결제 인증 및 이용요금 정산",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "㈜다날",
+     "work": "휴대폰 본인확인서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "(주)다날",
+     "work": "본인확인 업무대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "금융결제원",
+   "kind": "결제",
+   "name": "금융결제원",
+   "uses": [
+    {
+     "app": "kakaopay",
+     "raw": "금융결제원",
+     "work": "신분증 진위확인정보 중계, 오프라인 가맹점 결제서비스 영업 대행",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "금융결제원",
+     "work": "오픈뱅킹서비스 제공, 출금이체 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "금융결제원",
+     "work": "은행계좌 자동이체 신청 및 인출 요청",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "금융결제원",
+     "work": "신용카드 인증 및 결제",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "지에스네트웍스",
+   "kind": "택배·배송",
+   "name": "GS네트웍스",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "(주)지에스네트웍스",
+     "work": "상품배송 및 반송, 택배 예약",
+     "only": "솔드아웃"
+    },
+    {
+     "app": "bunjang",
+     "raw": "지에스네트웍스",
+     "work": "편의점 운송 용역 업무",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)GS네트웍스",
+     "work": "편의점택배 운송 용역",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "효성itx",
+   "kind": "고객 상담",
+   "name": "효성ITX",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "효성ITX(주)",
+     "work": "고객상담 및 고객센터 운영",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "효성ITX",
+     "work": "고객 상담 업무",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "효성ITX(주)",
+     "work": "통합센터(고객센터, 가맹점센터, 금융안심센터 등) 운영 및 상담",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "카카오",
+   "kind": "맞춤 광고",
+   "name": "카카오",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "(주)카카오",
+     "work": "맞춤형 광고 및 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)카카오",
+     "work": "API 제공 서비스, 데이터 분석, 상담톡, 문자메시지 등",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "㈜카카오",
+     "work": "고객 설문 및 정보 등의 DB 수집 플랫폼 제공",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "젤라블루코리아",
+   "kind": "경품 발송",
+   "name": "젤라블루코리아",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "(주)젤라블루코리아",
+     "work": "이벤트 경품 운영 대행",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "젤라블루코리아",
+     "work": "이벤트 당첨자 발표 및 경품 발송",
+     "only": ""
+    },
+    {
+     "app": "tving",
+     "raw": "(주)젤라블루코리아",
+     "work": "이벤트 경품 배송 대행 서비스",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "openai",
+   "kind": "AI 상담·요약",
+   "name": "OpenAI",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "OpenAI",
+     "work": "AI 상담(챗봇) 응답 생성 및 상담 내용 요약, 상품 후기 요약",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "OpenAI",
+     "work": "이용자 요청 처리 및 입력 데이터 요약",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "OpenAI, LLC",
+     "work": "고객센터 상담 품질 향상, U+tv 음성검색·챗봇 답변(국외 이전)",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "코리아포트원",
+   "kind": "결제",
+   "name": "코리아포트원",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "주식회사 코리아포트원",
+     "work": "결제 대행 서비스",
+     "only": "29CM"
+    },
+    {
+     "app": "kream",
+     "raw": "(주)코리아포트원",
+     "work": "간편 결제 연동",
+     "only": ""
+    },
+    {
+     "app": "bunjang",
+     "raw": "주식회사 코리아포트원",
+     "work": "상품 구매에 필요한 결제정보 전송",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "핌즈",
+   "kind": "택배·배송",
+   "name": "핌즈",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "핌즈(주)",
+     "work": "반품 접수 및 배송조회",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "핌즈(주)",
+     "work": "상품 반품처리, 배송조회",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "핌즈(주)",
+     "work": "반품네트워킹, 전담반품 서비스",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "섹타나인",
+   "kind": "결제",
+   "name": "섹타나인",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "(주)섹타나인",
+     "work": "오프라인 결제 대행",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)섹타나인",
+     "work": "카카오쇼핑 금액형 교환권 환불 업무",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)섹타나인",
+     "work": "오프라인 가맹점 결제서비스 영업 대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "다우기술",
+   "kind": "판매자 연동",
+   "name": "다우기술",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "(주)다우기술",
+     "work": "구매자 정보 전달 및 배송 처리",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)다우기술",
+     "work": "카카오쇼핑 금액형 교환권 환불 업무",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)다우기술",
+     "work": "판매자 통합관리솔루션 연동",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "케이에스넷",
+   "kind": "결제",
+   "name": "KSNET",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "주식회사 케이에스넷",
+     "work": "결제시스템 제공",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)케이에스넷",
+     "work": "오프라인 가맹점 결제서비스 영업 대행",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "(주)케이에스넷",
+     "work": "은행계좌 자동이체 신청 시 계좌 인증",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "갤럭시아머니트리",
+   "kind": "결제",
+   "name": "갤럭시아머니트리",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "갤럭시아머니트리 주식회사",
+     "work": "결제시스템 제공",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "갤럭시아머니트리",
+     "work": "카카오쇼핑 금액형 교환권 환불 업무",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "갤럭시아머니트리㈜",
+     "work": "휴대폰 결제 인증 및 이용요금 정산",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "다우데이타",
+   "kind": "결제",
+   "name": "다우데이타",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "(주)다우데이타",
+     "work": "결제시스템 제공",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "다우데이타",
+     "work": "카카오인증서 데이터 중계 및 전송",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)다우데이타",
+     "work": "오프라인 가맹점 결제서비스 영업 대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "메타엠",
+   "kind": "고객 상담",
+   "name": "메타엠",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "㈜메타엠",
+     "work": "고객센터 운영, 콜시스템 유지보수, 고객 상담",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "메타엠",
+     "work": "고객 상담 업무",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "㈜메타엠",
+     "work": "고객 상담, TM 업무",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "더치트",
+   "kind": "사기 조회",
+   "name": "더치트",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "더치트 주식회사",
+     "work": "사기거래 방지, 부정가입 방지",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "더치트(주)",
+     "work": "금융사기방지 API 조회 서비스",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "더치트(주)",
+     "work": "사기 피해 사례가 등록된 계좌 여부 확인",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "엘지씨엔에스",
+   "kind": "문자·알림 보내기",
+   "name": "LG CNS",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "㈜LGCNS",
+     "work": "카카오톡 메시지 발송업무",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "엘지씨엔에스",
+     "work": "메시지 발송",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "(주)엘지씨엔에스",
+     "work": "정보저장 및 인프라 운영, 고객센터 콜 시스템 운영 등",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "sk브로드밴드",
+   "kind": "문자·알림 보내기",
+   "name": "SK브로드밴드",
+   "uses": [
+    {
+     "app": "coupang",
+     "raw": "SK브로드밴드",
+     "work": "안심번호서비스",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "(주)SK브로드밴드",
+     "work": "ARS 인증, 안심번호 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "SK 브로드밴드㈜",
+     "work": "문자 메시지 발송, 안심번호·안심콜 운영",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "nice신용정보",
+   "kind": "미납 요금 안내·추심",
+   "name": "NICE신용정보",
+   "uses": [
+    {
+     "app": "coupang",
+     "raw": "NICE신용정보",
+     "work": "납부 및 미납 요금 안내, 채권 추심",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "NICE신용정보(주)",
+     "work": "연체 채권 회수활동 관련 업무",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "NICE신용정보㈜",
+     "work": "미납 요금 채권 추심 및 관련 고객 상담",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "더즌",
+   "kind": "결제",
+   "name": "더즌",
+   "uses": [
+    {
+     "app": "kakaotalk",
+     "raw": "(주)더즌",
+     "work": "결제처리, 현금영수증 발행 및 계좌점유 인증",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)더즌",
+     "work": "펌뱅킹 중계 및 부가서비스 등",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "더즌",
+     "work": "가상계좌 결제 대행",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "라온시큐어",
+   "kind": "본인 확인",
+   "name": "라온시큐어",
+   "uses": [
+    {
+     "app": "kakaotalk",
+     "raw": "라온시큐어(주)",
+     "work": "본인확인 및 성인인증, 카카오인증서 데이터 중계",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "라온시큐어(주)",
+     "work": "토스 전자인증서비스의 판매 및 유통 중계",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "라온시큐어(주)",
+     "work": "USIM스마트인증 서비스 동의 획득",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "쿠프마케팅",
+   "kind": "경품 발송",
+   "name": "쿠프마케팅",
+   "uses": [
+    {
+     "app": "kakaotalk",
+     "raw": "(주)쿠프마케팅",
+     "work": "카카오쇼핑 금액형 교환권 환불 업무",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "(주)쿠프마케팅",
+     "work": "이벤트 쿠폰 발급 및 민원처리",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "(주)쿠프마케팅",
+     "work": "이벤트 경품 모바일 쿠폰 발송",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "한국정보인증",
+   "kind": "본인 확인",
+   "name": "한국정보인증",
+   "uses": [
+    {
+     "app": "kakaotalk",
+     "raw": "한국정보인증",
+     "work": "카카오인증서 데이터 중계 및 전송",
+     "only": ""
+    },
+    {
+     "app": "toss",
+     "raw": "한국정보인증",
+     "work": "토스 전자인증서비스 이용 및 중계",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "한국정보인증㈜",
+     "work": "본인확인(공동인증서 인증 등)",
+     "only": "T 월드·PASS 인증서"
+    }
+   ]
+  },
+  {
+   "key": "바로고",
+   "kind": "택배·배송",
+   "name": "바로고",
+   "uses": [
+    {
+     "app": "toss",
+     "raw": "(주)바로고",
+     "work": "USIM 배달 대행",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "(주)바로고",
+     "work": "유심 배송",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "주식회사 바로고",
+     "work": "배달 대행 업무",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "appsflyer",
+   "kind": "이용 기록 분석",
+   "name": "AppsFlyer",
+   "uses": [
+    {
+     "app": "toss",
+     "raw": "AppsFlyer",
+     "work": "행위 로그 수집 및 통계 분석",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "앱스플라이어",
+     "work": "SNS 광고게시(국외 이전)",
+     "only": ""
+    },
+    {
+     "app": "netflix",
+     "raw": "AppsFlyer",
+     "work": "디지털 광고",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "엠지신용정보",
+   "kind": "미납 요금 안내·추심",
+   "name": "MG신용정보",
+   "uses": [
+    {
+     "app": "skt",
+     "raw": "MG신용정보㈜",
+     "work": "미납 요금 채권 추심 및 관련 고객 상담",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "엠지신용정보㈜",
+     "work": "미납 요금 채권 추심 및 관련 고객 상담",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "MG신용정보",
+     "work": "미납요금 안내 및 상담, 채권추심",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "고려신용정보",
+   "kind": "미납 요금 안내·추심",
+   "name": "고려신용정보",
+   "uses": [
+    {
+     "app": "skt",
+     "raw": "고려신용정보㈜",
+     "work": "미납 요금 채권 추심 및 관련 고객 상담",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "고려신용정보(주)",
+     "work": "미납 요금 채권 추심 및 관련 고객 상담",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "고려신용정보(주)",
+     "work": "미납요금 안내 및 상담, 채권추심",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "데이사이드",
+   "kind": "본인 확인",
+   "name": "데이사이드",
+   "uses": [
+    {
+     "app": "skt",
+     "raw": "데이사이드㈜",
+     "work": "신분증 사본 판별 및 안면인증",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "데이사이드",
+     "work": "핸드폰 가입 시 안면 인증",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "주식회사 데이사이드",
+     "work": "신분증 사본 판별 및 안면인증",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "아톤",
+   "kind": "본인 확인",
+   "name": "아톤",
+   "uses": [
+    {
+     "app": "skt",
+     "raw": "㈜아톤",
+     "work": "본인확인(PASS인증서 인증 등)",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "(주)아톤",
+     "work": "전화번호안심로그인·휴대폰안심 서비스 동의 획득",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "(주)아톤",
+     "work": "PASS 인증서 중계 시스템 운영, PASS 앱 개발, 운영",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "헥토이노베이션",
+   "kind": "본인 확인",
+   "name": "헥토이노베이션",
+   "uses": [
+    {
+     "app": "skt",
+     "raw": "㈜헥토이노베이션",
+     "work": "본인 확인 서비스 관련 시스템, PASS 앱 운영",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "(주)헥토이노베이션",
+     "work": "내정보 보호 부가서비스 동의 획득",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "주식회사 헥토이노베이션",
+     "work": "PASS 머니 서비스 제공 및 마케팅 활동",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "비즈톡",
+   "kind": "문자·알림 보내기",
+   "name": "비즈톡",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "비즈톡",
+     "work": "알림 메시지 발송",
+     "only": "솔드아웃"
+    },
+    {
+     "app": "kakaopay",
+     "raw": "비즈톡(주)",
+     "work": "알림톡 및 문자메시지 전송",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "ks한국고용정보",
+   "kind": "고객 상담",
+   "name": "KS한국고용정보",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "(주)KS한국고용정보",
+     "work": "고객상담 및 고객센터 운영",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "케이에스한국고용정보",
+     "work": "고객 상담 업무",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "굿스플로",
+   "kind": "택배·배송",
+   "name": "굿스플로",
+   "uses": [
+    {
+     "app": "musinsa",
+     "raw": "굿스플로",
+     "work": "주문 배송 관리",
+     "only": "29CM"
+    },
+    {
+     "app": "coupang",
+     "raw": "굿스플로",
+     "work": "배송 및 반품 조회",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "네이버클라우드",
+   "kind": "데이터 보관·운영",
+   "name": "네이버클라우드",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "네이버클라우드㈜",
+     "work": "서비스 제공을 위한 시스템 개발 및 운영, 고객상담시스템 운영 및 유지보수",
+     "only": ""
+    },
+    {
+     "app": "skt",
+     "raw": "네이버클라우드",
+     "work": "DID 신분증/증명서 데이터 보관 관리",
+     "only": "이니셜"
+    }
+   ]
+  },
+  {
+   "key": "롯데글로벌로지스",
+   "kind": "택배·배송",
+   "name": "롯데글로벌로지스",
+   "uses": [
+    {
+     "app": "kream",
+     "raw": "롯데글로벌로지스",
+     "work": "상품 배송",
+     "only": ""
+    },
+    {
+     "app": "kurly",
+     "raw": "롯데글로벌로지스㈜",
+     "work": "배송 서비스",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "googlecloud",
+   "kind": "데이터 보관·운영",
+   "name": "구글 클라우드",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "Google Cloud Platform",
+     "work": "번개톡 서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "coupang",
+     "raw": "Google Cloud",
+     "work": "채팅 상담 기능 제공",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "지에스엠비즈",
+   "kind": "경품 발송",
+   "name": "GS엠비즈",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "㈜지에스엠비즈",
+     "work": "상품 및 경품(서비스)배송(전송)",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)GS엠비즈",
+     "work": "모바일쿠폰 대행발송",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "인포빕",
+   "kind": "문자·알림 보내기",
+   "name": "Infobip",
+   "uses": [
+    {
+     "app": "bunjang",
+     "raw": "Infobip",
+     "work": "SMS, 카카오톡 메시지 발송",
+     "only": ""
+    },
+    {
+     "app": "kakaotalk",
+     "raw": "인포빕",
+     "work": "문자메시지 서비스 제공",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "지에스네오텍",
+   "kind": "데이터 보관·운영",
+   "name": "GS네오텍",
+   "uses": [
+    {
+     "app": "coupang",
+     "raw": "GS 네오텍",
+     "work": "상담 시스템 유지보수",
+     "only": ""
+    },
+    {
+     "app": "wavve",
+     "raw": "GS네오텍",
+     "work": "구글 클라우드 운영 지원",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "스티비",
+   "kind": "문자·알림 보내기",
+   "name": "스티비",
+   "uses": [
+    {
+     "app": "kurly",
+     "raw": "스티비㈜",
+     "work": "이메일 발송 서비스",
+     "only": ""
+    },
+    {
+     "app": "tving",
+     "raw": "스티비",
+     "work": "뉴스레터 발송",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "에이비일팔공",
+   "kind": "이용 기록 분석",
+   "name": "에이비일팔공",
+   "uses": [
+    {
+     "app": "kurly",
+     "raw": "주식회사 에이비일팔공",
+     "work": "Braze, Amplitude 시스템 제공 및 기술지원",
+     "only": ""
+    },
+    {
+     "app": "kakaopay",
+     "raw": "(주)에이비일팔공",
+     "work": "에어브릿지를 통한 마케팅 및 광고 성과 분석",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "moloco",
+   "kind": "맞춤 광고",
+   "name": "Moloco",
+   "uses": [
+    {
+     "app": "kurly",
+     "raw": "MOLOCO, Inc.",
+     "work": "맞춤형 정보추천(국외 이전)",
+     "only": ""
+    },
+    {
+     "app": "tving",
+     "raw": "Moloco, Inc",
+     "work": "광고솔루션 운영 및 관리, 광고 대행 영업",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "하이픈코퍼레이션",
+   "kind": "결제",
+   "name": "하이픈코퍼레이션",
+   "uses": [
+    {
+     "app": "toss",
+     "raw": "(주)하이픈코퍼레이션",
+     "work": "펌뱅킹 서비스 중계",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "하이픈코퍼레이션",
+     "work": "이체·가상계좌·계좌 인증 정보 중계",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "우리신용정보",
+   "kind": "미납 요금 안내·추심",
+   "name": "우리신용정보",
+   "uses": [
+    {
+     "app": "skt",
+     "raw": "우리신용정보㈜",
+     "work": "미납 요금 채권 추심 및 관련 고객 상담",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "우리신용정보",
+     "work": "미납요금 안내 및 상담, 채권추심",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "한국마이크로소프트",
+   "kind": "데이터 보관·운영",
+   "name": "한국마이크로소프트",
+   "uses": [
+    {
+     "app": "skt",
+     "raw": "한국마이크로소프트(유)",
+     "work": "클라우드 인프라의 관리/운영",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "한국마이크로소프트(유)",
+     "work": "데이터 보관",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "네이버파이낸셜",
+   "kind": "결제",
+   "name": "네이버파이낸셜",
+   "uses": [
+    {
+     "app": "skt",
+     "raw": "네이버파이낸셜",
+     "work": "간편결제(네이버페이)를 통한 수납서비스 제공",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "네이버파이낸셜 주식회사",
+     "work": "요금 조회 및 수납 대행(네이버페이)",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "엠브레인",
+   "kind": "설문",
+   "name": "엠브레인",
+   "uses": [
+    {
+     "app": "skt",
+     "raw": "㈜엠브레인",
+     "work": "고객 만족도, 서비스 만족도 조사",
+     "only": ""
+    },
+    {
+     "app": "kt",
+     "raw": "엠브레인",
+     "work": "신규서비스 시험 참여자 답례품 발송",
+     "only": "지니TV"
+    }
+   ]
+  },
+  {
+   "key": "미래신용정보",
+   "kind": "미납 요금 안내·추심",
+   "name": "미래신용정보",
+   "uses": [
+    {
+     "app": "kt",
+     "raw": "미래신용정보㈜",
+     "work": "미납 요금 채권 추심 및 관련 고객 상담",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "미래신용정보",
+     "work": "미납요금 안내 및 상담, 채권추심",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "한국정보통신진흥협회",
+   "kind": "통신 정보 중계",
+   "name": "한국정보통신진흥협회(KAIT)",
+   "uses": [
+    {
+     "app": "kt",
+     "raw": "한국정보통신진흥협회(KAIT)",
+     "work": "분실신고 정보 제공, 미납 해지 시 알림",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "한국정보통신진흥협회(KAIT)",
+     "work": "개인(신용)정보 전송요구에 따른 중계 기관 이용",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "한국통신사업자연합회",
+   "kind": "통신 정보 중계",
+   "name": "한국통신사업자연합회(KTOA)",
+   "uses": [
+    {
+     "app": "kt",
+     "raw": "한국통신사업자연합회 (KTOA)",
+     "work": "스팸번호 차단 시스템 구축 및 운영",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "한국통신사업자연합회",
+     "work": "번호이동, 해지환급, 불법스팸 번호 차단",
+     "only": ""
+    }
+   ]
+  },
+  {
+   "key": "삼성전자",
+   "kind": "문자 서비스 운영",
+   "name": "삼성전자",
+   "uses": [
+    {
+     "app": "kt",
+     "raw": "삼성전자㈜",
+     "work": "채팅플러스(RCS) 서비스 운영",
+     "only": ""
+    },
+    {
+     "app": "lguplus",
+     "raw": "삼성전자",
+     "work": "RCS 서비스 제공 및 운영 관리",
+     "only": ""
+    }
+   ]
+  }
+ ]
+}

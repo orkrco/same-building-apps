@@ -1,0 +1,24 @@
+{
+  "name": "app-behind",
+  "version": "1.0.0",
+  "private": true,
+  "description": "쓰는 앱을 켜면 그 앱들이 개인정보 처리를 함께 맡긴 회사를 보여 주는 웹앱",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}
